@@ -283,7 +283,7 @@ form.addEventListener('submit', async (e) => {
   // Дублируем заявку в формы сайта — там тоже хранится история заявок.
   if (ok) {
     try {
-      await fetch('/f/guide', { method: 'POST', body: data });
+      await fetch('https://school-klyk.ru/f/guide', { method: 'POST', body: data });
     } catch (err) { /* история заявок не критична */ }
   }
   if (ok) {
