@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Написать в WhatsApp — Школа дрессировки «Клык»</title>
+<link rel="icon" href="/img/favicon.jpg" type="image/jpeg">
+<link rel="stylesheet" href="style.css">
+<style>
+  body { background: #0d0d0d; color: #fff; }
+  .wa-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 26px 16px; }
+  .wa-card { width: 100%; max-width: 560px; background: #161616; border: 1px solid #242424; border-radius: 20px; padding: 24px 20px; }
+  .wa-card h1 { font-size: 21px; margin: 0 0 6px; }
+  .wa-card p.lead { color: #9a9a9a; font-size: 15px; line-height: 1.55; margin: 0 0 18px; }
+  .wa-actions { display: flex; flex-direction: column; gap: 11px; }
+  .wa-actions a, .wa-actions button { display: block; width: 100%; text-align: center; padding: 16px 16px; border-radius: 14px; font-size: 16px; font-weight: 600; text-decoration: none; border: none; cursor: pointer; font-family: inherit; }
+  .wa-green { background: #25d366; color: #08310f; }
+  .wa-dark { background: #1f1f1f; color: #fff; border: 1px solid #2e2e2e; }
+  .wa-tg { background: #2aabee; color: #06283a; }
+  .wa-num { margin-top: 20px; padding: 16px; border-radius: 14px; background: #1c1c1c; border: 1px solid #2a2a2a; }
+  .wa-num b { display: block; font-size: 20px; font-family: var(--font-display); letter-spacing: .02em; }
+  .wa-num span { display: block; color: #8a8a8a; font-size: 13px; margin-top: 6px; line-height: 1.5; }
+  .wa-qr { margin-top: 20px; padding: 16px; border-radius: 14px; background: #fff; color: #111; text-align: center; }
+  .wa-qr img { width: 220px; height: 220px; image-rendering: pixelated; }
+  .wa-qr div { font-size: 13px; line-height: 1.5; margin-top: 10px; color: #333; }
+  .wa-step { margin-top: 18px; color: #bdbdbd; font-size: 14px; line-height: 1.6; }
+  .wa-step ol { padding-left: 20px; margin: 8px 0 0; }
+  .wa-step li { margin-bottom: 6px; }
+  .wa-step b { color: #fff; }
+  .wa-back { display: inline-block; margin-top: 20px; color: #8a8a8a; font-size: 14px; }
+  .wa-ok { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: #10240f; border: 1px solid #1f4a1d; color: #9fe09b; font-size: 14px; display: none; }
+</style>
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://school-klyk.ru/wa.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Школа дрессировки «Клык»">
+<meta property="og:title" content="Как связаться со мной — школа дрессировки «Клык»">
+<meta property="og:url" content="https://school-klyk.ru/wa.html">
+  <link rel="stylesheet" href="/fonts.css">
+</head>
+<body>
+<div class="wa-page">
+  <div class="wa-card">
+    <h1>Как связаться со мной</h1>
+    <p class="lead">Школа дрессировки «Клык», кинолог Кондратенко Антон. Обычно отвечаю в течение дня. Самый быстрый способ — Telegram или звонок.</p>
+
+    <div class="wa-actions">
+      <a class="wa-tg" href="https://t.me/Pro_Kinolog" target="_blank" rel="noopener">✈️ Написать в Telegram</a>
+      <a class="wa-dark" href="https://www.instagram.com/_instructor_kinolog_/" target="_blank" rel="noopener">📸 Написать в Instagram</a>
+      <a class="wa-dark" href="tel:+79950171293">☎️ Позвонить: +7(995)-017-12-93</a>
+      <a class="wa-green" id="openApp" href="https://wa.me/79950171293">Открыть WhatsApp и написать</a>
+      <a class="wa-dark" id="openExt" href="https://wa.me/79950171293">Открыть ссылку wa.me</a>
+      <button class="wa-dark" id="copyBtn">Скопировать номер +7(995)-017-12-93</button>
+    </div>
+
+    <div class="wa-ok" id="ok">Номер скопирован. Откройте WhatsApp → «Новый чат» → вставьте номер и напишите.</div>
+
+    <div class="wa-num">
+      <b>+7(995)-017-12-93</b>
+      <span>Готовое сообщение: «Здравствуйте! Хочу записаться к Вам на занятие. В какое время можно будет?»</span>
+    </div>
+
+    <div class="wa-qr">
+      <img loading="lazy" decoding="async" src="img/wa-qr.png" alt="QR-код для чата в WhatsApp">
+      <div>Наведите камеру телефона на код — откроется чат в WhatsApp с уже готовым текстом.</div>
+    </div>
+
+    <div class="wa-qr">
+      <img decoding="async" fetchpriority="high" src="img/qr-klyk.png" alt="QR-код на сайт школы «Клык»">
+      <div>Этот код ведёт на сайт школы дрессировки «Клык»: school-klyk.ru</div>
+    </div>
+
+    <div class="wa-step">
+      <b>Если WhatsApp не открывается</b>
+      <ol>
+        <li><b>Самый надёжный способ:</b> нажмите «Открыть во внешнем браузере» — Telegram и другие приложения откроют ссылку в обычном браузере, а он уже умеет запускать WhatsApp.</li>
+        <li><b>В Telegram вручную:</b> откройте ссылку → кнопка «≡» справа сверху → <b>«Открыть в браузере»</b>.</li>
+        <li><b>На Android:</b> Telegram → «Настройки» → «Другие настройки» → включите <b>«Открывать поддерживаемые ссылки»</b> — иначе Telegram блокирует запуск WhatsApp.</li>
+        <li><b>На iPhone:</b> нажмите на ссылку и удерживайте → «Открыть в Safari».</li>
+        <li>Не сработало ни одно — напишите в Telegram или позвоните по номеру выше.</li>
+      </ol>
+    </div>
+
+    <a class="wa-back" href="/">← Вернуться на сайт</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  var PHONE = "79950171293";
+  var TEXT = "Здравствуйте! Хочу записаться к Вам на занятие\u2665\nВ какое время можно будет?";
+  var enc = encodeURIComponent(TEXT);
+  var WA = "https://wa.me/" + PHONE;
+  var ua = navigator.userAgent;
+  var isAndroid = /Android/i.test(ua);
+  var app = document.getElementById("openApp");
+  var ext = document.getElementById("openExt");
+
+  // В обычном браузере открываем приложение напрямую.
+  var isAndroid = /Android/i.test(ua);
+  if (isAndroid) {
+    app.href = "intent://send/?phone=" + PHONE + "&text=" + enc +
+      "#Intent;scheme=whatsapp;package=com.whatsapp;S.com.whatsapp.phone=" + PHONE +
+      ";S.com.whatsapp.text=" + enc + ";end";
+  } else {
+    app.href = "whatsapp://send?phone=" + PHONE + "&text=" + enc;
+    app.addEventListener("click", function (e) {
+      e.preventDefault();
+      var hidden = false;
+      document.addEventListener("visibilitychange", function () { if (document.hidden) hidden = true; });
+      window.location.href = "whatsapp://send?phone=" + PHONE + "&text=" + enc;
+      setTimeout(function () {
+        if (!hidden) window.location.href = WA;
+      }, 1400);
+    });
+  }
+  // Запасная кнопка — обычная https-ссылка (работает везде, где приложение есть).
+  ext.href = WA;
+
+  var btn = document.getElementById("copyBtn");
+  var ok = document.getElementById("ok");
+  btn.addEventListener("click", function () {
+    var done = function () {
+      ok.style.display = "block";
+      btn.textContent = "Номер скопирован ✓";
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText("+7(995)-017-12-93").then(done, function () { fallback(); });
+    } else { fallback(); }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = "+7(995)-017-12-93";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+})();
+</script>
+</body>
+</html>
