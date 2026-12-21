@@ -1,6 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /wa.html
-
-Host: school-klyk.ru
-Sitemap: https://school-klyk.ru/sitemap.xml
+Disallow: /
