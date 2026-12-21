@@ -272,7 +272,11 @@ p { margin: 0 0 16px; max-width: 62ch; }
   display: block;
   width: 148px;
   height: 148px;
-  border-radius: 10px;
+  /* QR-код нельзя обрезать и скруглять: угловые маркеры — часть кода. */
+  border-radius: 0;
+  object-fit: contain;
+  background: #fff;
+  padding: 4px;
   animation: none;
 }
 .hero__qr-text { display: flex; flex-direction: column; gap: 6px; }
@@ -431,7 +435,12 @@ p { margin: 0 0 16px; max-width: 62ch; }
 .site-footer a:hover { color: var(--fg); }
 .qr-block { display: flex; align-items: center; gap: 12px; }
 .qr-block > * + * { margin-left: 12px; }
-.qr-block img { border-radius: 8px; background: #fff; padding: 6px; }
+.qr-block img {
+  border-radius: 0;
+  background: #fff;
+  padding: 8px;
+  object-fit: contain;
+}
 .qr-block p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.4; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 20px; }
 
