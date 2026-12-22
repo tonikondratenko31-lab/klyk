@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="./img/favicon-32.png" type="image/png">
+<link rel="icon" sizes="192x192" href="./img/favicon-192.png" type="image/png">
+<link rel="icon" href="./favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
 <meta name="theme-color" content="#eef0ee">
 <link rel="preload" as="font" type="font/woff2" href="./fonts/onest-400-cyrillic.woff2" crossorigin>
-<link rel="preload" as="image" href="./img/klyk-hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="./img/klyk-hero.avif" type="image/avif" fetchpriority="high">
 <title>Кинолог в Москве — школа дрессировки собак «Клык»</title>
 <meta name="description" content="Кинолог в Москве и Московской области: дрессировка собак, курсы послушания и социализации, аджилинг, выезд на дом. Индивидуальные и групповые занятия, первая встреча — знакомство с собакой и план тренировок.">
-<link rel="icon" href="./img/favicon.webp" type="image/webp">
 <link rel="stylesheet" href="style.css?v=20261222">
 <meta name="yandex-verification" content="806c22c665dda8a5">
 <link rel="canonical" href="https://school-klyk.ru/">
@@ -38,7 +40,7 @@
   "description": "Школа дрессировки собак в Москве и Московской области: курсы послушания, социализации и аджилинга, индивидуальные и групповые занятия, выезд на дом.",
   "url": "https://school-klyk.ru/",
   "image": "https://school-klyk.ru/img/og-cover.jpg",
-  "logo": "https://school-klyk.ru/img/favicon.webp",
+  "logo": "https://school-klyk.ru/img/logo-512.png",
   "telephone": "+7-995-017-12-93",
   "priceRange": "2.000–15.000 ₽",
   "currenciesAccepted": "RUB",
@@ -127,7 +129,10 @@
         <p class="hero__note">Первое занятие — 1 час: знакомство с собакой, разбор её поведения и план тренировок. Бесплатная консультация при записи, ответ в течение дня.</p>
       </div>
       <div class="hero__media">
-        <img src="./img/klyk-hero.webp" alt="Кинолог на дрессировочной площадке в парке с группой собак" width="1200" height="896" loading="eager" fetchpriority="high" decoding="sync">
+        <picture>
+          <source srcset="./img/klyk-hero.avif" type="image/avif">
+          <img src="./img/klyk-hero.webp" alt="Кинолог на дрессировочной площадке в парке с группой собак" width="1200" height="896" loading="eager" fetchpriority="high" decoding="sync">
+        </picture>
         <div class="hero__qr">
           <a class="hero__qr-img" href="https://t.me/klyk_zayavka_bot?start=zapis" target="_blank" rel="noopener">
             <img src="img/qr-bot-zapis.png" alt="QR-код: открыть бот и оставить заявку на занятие" width="540" height="540" loading="lazy" decoding="async">
